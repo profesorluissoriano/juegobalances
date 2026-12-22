@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juegos de Repaso · Balance y Cuenta de PyG abreviados</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="min-h-screen text-slate-900">
+<header class="px-4 pt-6 pb-3 max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+  <div>
+    <h1 class="titulo text-3xl md:text-5xl text-white drop-shadow">Cuadra el Balance 🎯</h1>
+    <p class="text-white/90 font-bold">Balance y Cuenta de PyG abreviados · Contabilidad y Fiscalidad 2º AF</p>
+  </div>
+  <div class="flex gap-3">
+    <div class="stat"><span>Nivel</span><b id="nivel">0/0</b></div>
+    <div class="stat"><span>Puntos</span><b id="puntos">0</b></div>
+  </div>
+</header>
+
+<main class="max-w-7xl mx-auto px-4 pb-10">
+  <nav id="tabs" class="flex flex-wrap gap-2 my-3"></nav>
+  <section class="card p-4 mb-4">
+    <h2 id="caso-titulo" class="titulo text-2xl text-violet-700"></h2>
+    <p id="caso-texto" class="font-semibold text-slate-700"></p>
+    <p class="text-sm text-slate-500 mt-1">👆 Arrastra cada cuenta a su apartado (o toca la cuenta y luego el apartado). Toca una cuenta colocada para devolverla.</p>
+  </section>
+
+  <div class="grid lg:grid-cols-[320px_1fr] gap-4 items-start">
+    <aside class="card p-3 lg:sticky lg:top-3">
+      <h3 class="titulo text-lg mb-2">🧾 Cuentas <span id="pendientes" class="badge"></span></h3>
+      <div id="banco" class="flex flex-wrap lg:flex-col gap-2 max-h-[60vh] overflow-y-auto"></div>
+    </aside>
+    <section>
+      <div id="estado" class="grid md:grid-cols-2 gap-4"></div>
+      <div id="resumen" class="card mt-4 p-4 text-center titulo text-xl"></div>
+    </section>
+  </div>
+
+  <div class="flex flex-wrap gap-3 mt-5 items-center">
+    <button id="btnCheck" class="btn bg-emerald-500">✅ Comprobar</button>
+    <button id="btnSol" class="btn bg-amber-500">💡 Ver solución</button>
+    <button id="btnReset" class="btn bg-rose-500">🔄 Reiniciar</button>
+    <p id="msg" class="titulo text-xl text-white drop-shadow"></p>
+  </div>
+</main>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
